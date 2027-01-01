@@ -1,19 +1,19 @@
 {
- "generated_at": "2027-01-01 04:02:37",
- "trade_date": "2026-12-31",
- "today": "2027-01-01",
- "is_workday": true,
+ "generated_at": "2027-01-02 04:12:28",
+ "trade_date": "2027-01-01",
+ "today": "2027-01-02",
+ "is_workday": false,
  "summary": {
   "total_value": 1046713.69,
   "total_cost": 1080992.91,
   "total_pnl": -34279.22,
   "total_pnl_pct": -3.17,
-  "day_pnl": 11760.51,
-  "day_pnl_pct": 1.14,
-  "counted": 19,
+  "day_pnl": 78.97,
+  "day_pnl_pct": 0.07,
+  "counted": 2,
   "total": 19,
-  "up": 18,
-  "down": 1,
+  "up": 2,
+  "down": 0,
   "flat": 0,
   "no_new_nav": false
  },
@@ -26,7 +26,7 @@
    "cost": 674098.65,
    "pnl": -16903.33,
    "pnl_pct": -2.51,
-   "day_pnl": 10052.81,
+   "day_pnl": 0,
    "weight": 62.79
   },
   "B": {
@@ -37,7 +37,7 @@
    "cost": 406894.26,
    "pnl": -17375.89,
    "pnl_pct": -4.27,
-   "day_pnl": 1707.7,
+   "day_pnl": 78.97,
    "weight": 37.21
   }
  },
@@ -56,10 +56,10 @@
    "pnl_pct": 1.39,
    "weight": 7.72,
    "day_pct": 1.45,
-   "day_pnl": 1154.55,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "001638",
@@ -75,10 +75,10 @@
    "pnl_pct": -0.44,
    "weight": 6.96,
    "day_pct": -0.13,
-   "day_pnl": -94.85,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "023925",
@@ -94,10 +94,10 @@
    "pnl_pct": -5.45,
    "weight": 6.96,
    "day_pct": 2.65,
-   "day_pnl": 1880.37,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "018505",
@@ -113,10 +113,10 @@
    "pnl_pct": -6.01,
    "weight": 6.5,
    "day_pct": 4.24,
-   "day_pnl": 2766.68,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "110012",
@@ -132,10 +132,10 @@
    "pnl_pct": -14.23,
    "weight": 6.38,
    "day_pct": 0.3,
-   "day_pnl": 199.64,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "006551",
@@ -151,10 +151,10 @@
    "pnl_pct": -16.37,
    "weight": 6.11,
    "day_pct": 1.75,
-   "day_pnl": 1100.31,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "002910",
@@ -170,10 +170,10 @@
    "pnl_pct": 54.7,
    "weight": 5.89,
    "day_pct": 3.41,
-   "day_pnl": 2032.95,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "017670",
@@ -189,10 +189,10 @@
    "pnl_pct": -0.16,
    "weight": 5.87,
    "day_pct": 0.83,
-   "day_pnl": 505.91,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "007109",
@@ -208,10 +208,10 @@
    "pnl_pct": 2.69,
    "weight": 5.27,
    "day_pct": 0.34,
-   "day_pnl": 186.82,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "019942",
@@ -227,10 +227,10 @@
    "pnl_pct": -13.91,
    "weight": 5.13,
    "day_pct": 0.6,
-   "day_pnl": 320.43,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "006381",
@@ -246,10 +246,10 @@
    "pnl_pct": 29.14,
    "weight": 8.73,
    "day_pct": 0.17,
-   "day_pnl": 155.03,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "013309",
@@ -266,7 +266,7 @@
    "weight": 8.4,
    "day_pct": 0.06,
    "day_pnl": 52.74,
-   "lag": 0,
+   "lag": 1,
    "source": "蛋卷",
    "counted": true
   },
@@ -284,10 +284,10 @@
    "pnl_pct": -26.92,
    "weight": 5.5,
    "day_pct": 0.34,
-   "day_pnl": 195.12,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "006328",
@@ -303,10 +303,10 @@
    "pnl_pct": -15.48,
    "weight": 3.29,
    "day_pct": 0.4,
-   "day_pnl": 137.36,
-   "lag": 1,
+   "day_pnl": null,
+   "lag": 2,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "519195",
@@ -322,10 +322,10 @@
    "pnl_pct": 80.4,
    "weight": 3.25,
    "day_pct": 0.98,
-   "day_pnl": 330.55,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "001980",
@@ -341,10 +341,10 @@
    "pnl_pct": -3.23,
    "weight": 2.77,
    "day_pct": 1.54,
-   "day_pnl": 440.18,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "023074",
@@ -361,7 +361,7 @@
    "weight": 2.28,
    "day_pct": 0.11,
    "day_pnl": 26.23,
-   "lag": 0,
+   "lag": 1,
    "source": "蛋卷",
    "counted": true
   },
@@ -379,10 +379,10 @@
    "pnl_pct": -28.54,
    "weight": 1.61,
    "day_pct": 0.7,
-   "day_pnl": 117.37,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   },
   {
    "code": "021526",
@@ -398,17 +398,125 @@
    "pnl_pct": 0.79,
    "weight": 1.37,
    "day_pct": 1.8,
-   "day_pnl": 253.12,
-   "lag": 0,
+   "day_pnl": null,
+   "lag": 1,
    "source": "蛋卷",
-   "counted": true
+   "counted": false
   }
  ],
  "lagging": [
   {
+   "code": "014080",
+   "name": "交银启汇混合C",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "110012",
+   "name": "易方达科汇灵活配置混合",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "001638",
+   "name": "前海开源优势蓝筹股票C",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "023925",
+   "name": "永赢价值发现慧选混合发起C",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "018505",
+   "name": "景顺长城周期优选混合C",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "006551",
+   "name": "中庚价值领航混合",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "002910",
+   "name": "易方达供给改革混合",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "017670",
+   "name": "大成卓远视野混合C",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "019942",
+   "name": "富国洞见价值股票C",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "007109",
+   "name": "南方沪港深核心优势混合A",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "013309",
+   "name": "易方达恒生科技ETF联接(QDII)C",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "006381",
+   "name": "华夏恒生ETF联接C",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "162214",
+   "name": "宏利领先中小盘混合",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
    "code": "006328",
    "name": "易方达中证海外中国互联网50ETF联接(QDII)C",
    "nav_date": "2026-12-30",
+   "lag": 2
+  },
+  {
+   "code": "519195",
+   "name": "万家品质生活灵活配置混合A",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "023074",
+   "name": "国泰海通中证港股通高股息投资指数发起(QDII)C",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "001980",
+   "name": "中欧量化驱动混合A",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "008099",
+   "name": "广发价值领先混合A",
+   "nav_date": "2026-12-31",
+   "lag": 1
+  },
+  {
+   "code": "021526",
+   "name": "南华丰汇混合C",
+   "nav_date": "2026-12-31",
    "lag": 1
   }
  ],
@@ -737,6 +845,12 @@
    "value": 1046713.69,
    "pnl": -34279.22,
    "day_pnl": 11760.51
+  },
+  {
+   "date": "2027-01-01",
+   "value": 1046713.69,
+   "pnl": -34279.22,
+   "day_pnl": 78.97
   }
  ]
 }
